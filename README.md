@@ -62,5 +62,4 @@ RANGKAIAN GERBANG
    <img width="311" height="329" alt="image" src="https://github.com/user-attachments/assets/fb842ae7-4642-4ebd-8a48-2979d4dcb82a" />
 
 LINK TINKERCAD
-https://www.tinkercad.com/things/adxa3MeOZtq-tinkercad-gerbang-logika-pertemuan-8/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=yBPER21x_pIDgTSUKhGz_pGuxm9Myhqy2EYLy34Y3Eg
-https://www.tinkercad.com/things/adxa3MeOZtq-tinkercad-gerbang-logika-pertemuan-8/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=yBPER21x_pIDgTSUKhGz_pGuxm9Myhqy2EYLy34Y3Eg
+https://www.tinkercad.com/things/adxa3MeOZtq-tinkercad-gerbang-logika-pertemuan-8/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard&sharecode=bpY5__2aybh5lzHFBQZ6hk6TrAGe7CxhD0Ub-tSn4c0
