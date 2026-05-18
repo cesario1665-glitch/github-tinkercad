@@ -1,8 +1,10 @@
 # github-tinkercad
 Tugas Kelompok Praktikum Sistem Digital Shift D
+Simulasi Gerbang Logika berbasis web menggunakan Tinkercad
+
 Anggota kelompok 3:
-1. Aluis Vigo Alfani (H1H025030)
-2. Septia Fitri Ramadhani (H1H025019)
+1. Aluis Vigo Alfani             (H1H025030)
+2. Septia Fitri Ramadhani        (H1H025019)
 3. Cesario Agassi Chandra Wibawa (H1H025051)
    
 Komponen Utama dan Jalur Distribusi Daya
