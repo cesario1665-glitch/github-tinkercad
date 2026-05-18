@@ -1,17 +1,21 @@
 # github-tinkercad
-Tugas Kelompok Praktikum Sistem Digital
-
+Tugas Kelompok Praktikum Sistem Digital Shift D
+Anggota kelompok 3:
+1. Aluis Vigo Alfani (H1H025030)
+2. Septia Fitri Ramadhani (H1H025019)
+3. Cesario Agassi Chandra Wibawa (H1H025051)
+   
 Komponen Utama dan Jalur Distribusi Daya
 
 Setiap blok rangkaian menggunakan framework interkoneksi yang identik untuk mengaktifkan IC digital seri 74HC (High-speed CMOS):
 
  Penyaluran Daya (VCC & GND): 
-   Kabel merah menyalurkan tegangan positif dari power supply langsung ke pin VCC IC (biasanya pin 14) dan pin atas sakelar. Kabel hitam menghubungkan kutub negatif ke pin Ground IC (biasanya pin 7) serta kaki katoda LED melalui resistor pembatas arus.
+   Kabel merah muda menyalurkan tegangan positif dari power supply langsung ke pin VCC IC (biasanya pin 14) dan pin atas sakelar. Kabel hitam menghubungkan kutub negatif ke pin Ground IC (biasanya pin 7) serta kaki katoda LED melalui resistor pembatas arus.
  Mekanisme Input (DIP Switch): 
    Sakelar berfungsi sebagai pembentuk logika. Ketika sakelar digeser ke posisi ON, jalur dari VCC akan terhubung langsung ke pin input IC, menghasilkan logika 1 (HIGH).
- Indikator Output: Output dari IC (kabel cokelat/hitam dekat LED) dihubungkan ke kaki anoda LED. Resistor dipasang seri pada kaki katoda menuju GND untuk mencegah arus berlebih yang bisa merusak LED.
+ Indikator Output: Output dari IC (kabel hitam dekat LED) dihubungkan ke kaki anoda LED. Resistor dipasang seri pada kaki katoda menuju GND untuk mencegah arus berlebih yang bisa merusak LED.
+ 
 Analisis Teknis Tiap Gerbang Logika
-
 1. Gerbang AND (IC 74HC08)
    Konfigurasi Pin: Input 1 dihubungkan ke pin 1, Input 2 ke pin 2, dan Output diambil dari pin 3.Prinsip Kerja: Secara matematis mengimplementasikan perkalian Boolean (Y = A . B). Arus hanya akan mengalir menuju LED jika kedua gerbang input menerima tegangan HIGH secara bersamaan.
 
